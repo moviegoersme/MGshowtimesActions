@@ -12,7 +12,7 @@ name: Scrape CGR Cinémas (France)
         type: boolean
         default: false
   schedule:
-    - cron: "35 3,11,19 * * *"
+    - cron: "35 3 * * *"
 
 jobs:
   scrape:

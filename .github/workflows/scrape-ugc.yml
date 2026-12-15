@@ -12,7 +12,7 @@ name: Scrape UGC (France)
         type: boolean
         default: false
   schedule:
-    - cron: "50 3,11,19 * * *"
+    - cron: "50 3 * * *"
 
 jobs:
   scrape:
